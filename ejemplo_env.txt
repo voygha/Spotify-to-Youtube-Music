@@ -1,0 +1,12 @@
+# Spotify
+SPOTIFY_CLIENT_ID=tu_client_id
+SPOTIFY_CLIENT_SECRET=tu_client_secret
+SPOTIFY_REDIRECT_URI=http://localhost:8000/auth/spotify/callback
+SPOTIFY_SCOPE=playlist-read-private playlist-read-collaborative
+
+# Opción YT Music (ytmusicapi)
+YTMUSIC_HEADERS_PATH=./data/headers_auth.json
+
+# Opción YouTube Data API v3
+GOOGLE_OAUTH_CLIENT_SECRETS=./data/client_secret.json
+GOOGLE_OAUTH_TOKEN=./data/google_token.json
